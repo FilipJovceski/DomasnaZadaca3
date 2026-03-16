@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.DomasnaZadaca3." parent="Theme.AppCompat.Light.DarkActionBar">
+
+    </style>
+
+    <style name="Theme.DomasnaZadaca3" parent="Base.Theme.DomasnaZadaca3" />
+
+</resources>
